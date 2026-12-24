@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harvie016.github.io/demo-remont/rmr-06/sitemap.xml
