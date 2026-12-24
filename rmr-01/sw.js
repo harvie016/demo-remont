@@ -1,5 +1,5 @@
-/* Service Worker оболочки сайта «Ремонт квартир Самара»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-8c8e32fe";
+/* Service Worker оболочки сайта «Ремонт квартир сан-узлов»: кэширует страницы и ассеты, отдаёт офлайн. */
+const CACHE = "shell-9ace0ed6";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",
