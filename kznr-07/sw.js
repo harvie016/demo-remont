@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Ремонт квартир Казань»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-7645bb51";
+const CACHE = "shell-c433b62a";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

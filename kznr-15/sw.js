@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «ПСК ГРАФ»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-76a3653f";
+const CACHE = "shell-d216fc34";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Удачный ремонт»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-95348a3e";
+const CACHE = "shell-dbd58c3b";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Комфорт Мастер Сервис»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-14852f6e";
+const CACHE = "shell-14ab94d6";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

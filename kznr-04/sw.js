@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Ремонт и отделка квартир»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-8877c304";
+const CACHE = "shell-319dc7fe";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

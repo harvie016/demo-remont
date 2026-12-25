@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «GR Group»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-e6f076e2";
+const CACHE = "shell-66438923";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

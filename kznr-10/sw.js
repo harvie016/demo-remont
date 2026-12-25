@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Мастер на час»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-bd961ea7";
+const CACHE = "shell-41b8c89a";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

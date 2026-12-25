@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Просто Ремонт»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-9508086b";
+const CACHE = "shell-1797e356";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",

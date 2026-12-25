@@ -1,5 +1,5 @@
 /* Service Worker оболочки сайта «Весна»: кэширует страницы и ассеты, отдаёт офлайн. */
-const CACHE = "shell-dd0c8c73";
+const CACHE = "shell-d677769a";
 const ASSETS = [
   "index.html",
   "uslugi/index.html",
